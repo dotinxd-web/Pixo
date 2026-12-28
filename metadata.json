@@ -1,0 +1,6 @@
+{
+  "name": "Pixo",
+  "description": "Asistente de voz y chat 100% gratis y offline en español con personalidad feliz, enseñanza local, Wikipedia progresiva y generador de minijuegos HTML5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
